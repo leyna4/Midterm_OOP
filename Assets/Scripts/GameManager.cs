@@ -4,7 +4,7 @@ public class GameManager : MonoBehaviour
 {
     public static GameManager Instance;
     public int score = 0;
-    public float gameTime = 60f;
+    public float gameTime = 20f;
     public bool isPlaying = false;
     public int enemiesRemaining = 0;
 
@@ -18,7 +18,7 @@ public class GameManager : MonoBehaviour
 
     void Start()
     {
-        // sahnedeki enemy sayýsýný al
+        
         enemiesRemaining = FindObjectsOfType<Enemy>().Length;
         StartGame();
     }
@@ -36,7 +36,7 @@ public class GameManager : MonoBehaviour
     {
         isPlaying = true;
         score = 0;
-        // gameTime = 60f; // istersen baþlangýç deðeri koru
+        
         if (uiManager != null) uiManager.UpdateScore(score);
     }
 
